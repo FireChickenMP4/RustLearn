@@ -1,0 +1,10 @@
+D:\Desktop\Rust\tui-rs-test\target\debug\deps\gprimitives-ea13608dd74da15f.d: D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+D:\Desktop\Rust\tui-rs-test\target\debug\deps\libgprimitives-ea13608dd74da15f.rlib: D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+D:\Desktop\Rust\tui-rs-test\target\debug\deps\libgprimitives-ea13608dd74da15f.rmeta: D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs
+
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\lib.rs:
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\utils.rs:
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\macros.rs:
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gprimitives-1.10.0\src\nonzero_u256.rs:

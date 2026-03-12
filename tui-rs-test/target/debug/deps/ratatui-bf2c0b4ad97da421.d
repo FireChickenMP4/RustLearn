@@ -1,0 +1,10 @@
+D:\Desktop\Rust\tui-rs-test\target\debug\deps\ratatui-bf2c0b4ad97da421.d: D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\lib.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\prelude.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\stateful_widget_ref.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\widget_ref.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\init.rs
+
+D:\Desktop\Rust\tui-rs-test\target\debug\deps\libratatui-bf2c0b4ad97da421.rmeta: D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\lib.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\prelude.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\stateful_widget_ref.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\widget_ref.rs D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\init.rs
+
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\lib.rs:
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\prelude.rs:
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets.rs:
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\stateful_widget_ref.rs:
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\widget_ref.rs:
+D:\scoop\persist\rustup\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\init.rs:
