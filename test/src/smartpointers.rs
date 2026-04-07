@@ -14,12 +14,12 @@ pub fn smartpointers() {
     let b = Rc::clone(&a);
     println!("{},{}", a, b);
     let mut handles = vec![];
-    let num = Arc::new(1144514);
+    let num = Arc::new(114514);
     for _ in 0..5 {
         let temp = Arc::clone(&num);
         let handle = thread::spawn(move || {
             println!("{}", temp);
-            //这里闭包可能比当前函数活的久
+            //这里闭包（线程）可能比当前函数活的久
             //而num属于当前函数
             //如果说当前函数把num释放掉
             //闭包可能就会使用导致悬垂指针

@@ -39,7 +39,7 @@ pub async fn concurrence() {
     for _ in 0..10 {
         let counter = Arc::clone(&counter);
         //直接counter.clone也行,只不过一个方法调用一个关联函数罢了
-        //但是Arc这样更豪看显式
+        //但是Arc这样显式更豪看
         let handle = thread::spawn(move || {
             for _ in 0..10 {
                 let mut num = counter.lock().unwrap();
